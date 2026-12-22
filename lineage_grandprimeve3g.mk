@@ -1,0 +1,9 @@
+$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base.mk)
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, device/samsung/grandprimeve3g/device.mk)
+PRODUCT_NAME := lineage_grandprimeve3g
+PRODUCT_DEVICE := grandprimeve3g
+PRODUCT_BRAND := samsung
+PRODUCT_MANUFACTURER := samsung
+PRODUCT_MODEL := SM-G531H
+PRODUCT_SHIPPING_API_LEVEL := 22
